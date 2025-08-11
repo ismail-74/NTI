@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <title>task 1</title>
+</head>
+<body>
+    <h1>Assisment 2</h1>
+    <hr>
+    <h3>Objectives</h3>
+    <ul>
+        <li>learn the meaining of the following term: HTML table</li>
+        <li>learn how to create an HTML table using TR,TD,and TH tags.</li>
+        <li>learn to use ROWSPAN and COLSPAN attributes</li>
+    </ul>
+
+    <hr>
+
+    <h3>creating HTML tables</h3>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quaerat eligendi ab reiciendis? Doloremque, tenetur amet. 
+    </p>
+    <table border="2" width="80%" cellpadding="10" align="center" cellspacing="0" style="text-align: center;">
+        <thead>
+            <tr>
+                <td colspan="6" style="color: #75338F;"><strong>Jan's Spring Term 2006 afternoon Schedule</strong> </td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>monday</td>
+                <td>Tuesday</td>
+                <td>Wednesday</td>
+                <td>Thursday</td>
+                <td>Friday</td>
+            </tr>
+        </thead>
+        <tbody>
+            <!--1 o’clock schedule for the whole week -->
+            <tr>
+                <td>1:00</td>
+                <td rowspan="2" style="background-color: #FCCD99;">Office</td>
+                <td></td>
+                <td rowspan="2"  style="background-color: #FCCD99;">Office</td>
+                <td rowspan="8" style="background-color: #FCCD99;">Office Hours by Appt</td>
+                <td rowspan="2" style="background-color: #FCCD99;">Office</td>
+            </tr>
+            <tr>
+                <!--1:30 o’clock schedule for the whole week-->
+                <td>1:30</td>
+                <td rowspan="2" style="background-color: #CCCCCC;">Dept meeting</td>
+            </tr>
+            <tr>
+                <!--2 o’clock schedule for the whole week-->
+                <td>2:00</td>
+                <td rowspan="3" style="background-color: #04FF00;">MAT 108</td>
+                <td rowspan="3" style="background-color: #04FF00;">MAT 108</td>
+                <td rowspan="3" style="background-color: #04FF00;">MAT 108</td>
+            </tr>
+            <tr>
+                <!--2:30 o’clock schedule for the whole week-->
+                <td>2:30</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>3:00</td>
+                <td rowspan="3" style="background-color: #CCCCCC;">EC Meeting</td>
+            </tr>
+            <tr>
+                <!--3:30 o’clock schedule for the whole week-->
+                <td>3:30</td>
+                <td rowspan="3" style="background-color: #FF99FF;">CSC 205</td>
+                <td rowspan="3"style="background-color: #FF99FF;">CSC 205</td>
+                <td rowspan="3"style="background-color: #FF99FF;">CSC 205</td>
+            </tr>
+            <tr>
+                <td>4:00</td>
+            </tr>
+            <tr>
+                <td>4:30</td>
+                <td></td>
+            </tr>
+        </tbody>
+    </table>
+    
+</body>
+</html>
