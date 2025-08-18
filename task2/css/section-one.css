@@ -1,0 +1,131 @@
+*{ box-sizing: border-box; margin: 0;padding: 0;font-family: "Cairo", sans-serif
+}
+
+.container{width: 90%;margin: 0 auto;}
+.container-flued{width: 100%; margin: 0 auto;}
+
+.main-btn{
+    background-color: #FCD980;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    color: #282938;
+}
+.normal-btn{
+    border: none;
+    padding: 10px 15px;
+    background-color: white;
+    margin-right: 20px;
+}
+.p-color{ color: rgba(40, 41, 56, 0.6)}
+.normal-text-color{color: #FFFFFF;}
+.info img{
+    opacity: 60%;
+    margin-right: 15px;
+}
+.blue-bg{background-color: #1C1E53;}
+.text-color{color: rgb(40, 41, 56);}
+.inline-block{ display: inline-block; vertical-align: middle;}
+.text-center{text-align: center; margin: auto;}
+.w-80{width: 80%;}
+.w-70{width:70%;}
+.w-90{width: 90%;}
+.w-20{width: 20%;}
+.w-33{width: 33%;}
+.w-50{width: 50%;}
+
+.m-t{
+    margin-top: 50px;
+}
+.p-b{padding-bottom: 15px;}
+.courses{
+    position: relative;
+}
+.course-info{
+    padding: 15px;
+}
+.course-info > * {
+    margin-top: 20px;
+}
+
+.courses .course-img{
+    margin: 20px;
+}
+.courses .course-img img{
+    width: 100%;
+    height: 100%;
+}
+.info > *{
+    margin-right: 20px;
+}
+
+.address{font-size: 40px;}
+section hr{
+    margin-top: 20px;
+    border: none;
+    height: 1.5px;
+    background-color: #ECECF1;
+    color: #ECECF1;
+}
+
+.rate{
+    position: absolute;
+    top: 55%;
+    right: 6%;
+    background-color: #282938;
+    color: #ECECF1;
+    border-radius: 5px;
+    padding: 3px 6px;
+}
+
+
+
+.three{}
+.l-side{
+    background-image: url(Background.png),
+    url(digital-course.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 691px;
+    line-height: 3rem;
+}
+.l-side p{line-height: 2rem;}
+.l-side > *{
+   padding: 60px 70px;
+} 
+.r-side{
+    background-color: #1C1E53;
+    height: 691px;
+}
+.r-side > *{
+    margin: 60px;
+}
+.r-side form input{
+    margin-bottom: 20px;
+    width: 100%;
+    padding: 15px;
+    background-color: #1C1E53;
+    border: 1px solid gray;
+    border-radius: 10px;
+
+}
+footer{
+    padding: 40px;
+    padding-bottom: 0;
+}
+footer .contact-table{
+    border-radius: 10px 10px 0px 0px;
+}
+.contact-table tr,
+.contact-table td {
+  padding: 12px;
+}
+.links-table td{
+    padding-right: 130px;
+}
+.dark-text{color: rgb(28, 30, 83);}
+.dark-text-with-opacity{
+    color: rgba(28, 30, 83, .6);
+}
+.table-bg{background-color: #FCD980;}
